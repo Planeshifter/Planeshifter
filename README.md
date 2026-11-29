@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-In order to reach success, we need to have the vision to imagine it. As John Lennon said: "You won’t get anything unless you have the vision to imagine it." We have to have the courage to dream big and to have faith that our dreams can come true.
+Time passes quickly. As Mooie said, one day your life will flash before your eyes. In order to ensure that the movie of your life is worth watching, it is important to make the most of every moment and live life to the fullest. Make choices that will make you proud and happy.
 
 <!-- </quote> -->
 

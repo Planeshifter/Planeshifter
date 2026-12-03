@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-What must be done to find joy? Take action. Or, as Benjamin Disraeli said, "Action may not always bring happiness; but there is no happiness without action." This quote emphasizes the importance of taking action in life, as no matter how hard you wish for something, it will not come to fruition until you act on it. Taking action and being proactive is important for personal growth and for achieving short- and long-term goals in life. Taking action is a powerful way to bring about positive change and increase your sense of accomplishment.
+What is the most important goal in life? To get ahead of ourselves. Or, as E. Joseph Cossman said, "Our business in life is not to get ahead of others, but to get ahead of ourselves." This quote encourages us to push our own boundaries instead of comparing ourselves to others. By focusing on our own success, rather than trying to beat others, we can be more productive and move forward in our goals. This quote is important to us because it reminds us that our own progress is the key to future success.
 
 <!-- </quote> -->
 

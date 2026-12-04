@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-What is the most important goal in life? To get ahead of ourselves. Or, as E. Joseph Cossman said, "Our business in life is not to get ahead of others, but to get ahead of ourselves." This quote encourages us to push our own boundaries instead of comparing ourselves to others. By focusing on our own success, rather than trying to beat others, we can be more productive and move forward in our goals. This quote is important to us because it reminds us that our own progress is the key to future success.
+We all want to seize opportunities when they arise, but it's important to remember that not every opportunity is the right one for us. As Richard Branson said, "Business opportunities are like buses, there's always another one coming." Always stay vigilant, so when the right one comes along, you'll be ready to take it.
 
 <!-- </quote> -->
 

@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-We all want to seize opportunities when they arise, but it's important to remember that not every opportunity is the right one for us. As Richard Branson said, "Business opportunities are like buses, there's always another one coming." Always stay vigilant, so when the right one comes along, you'll be ready to take it.
+It's not the strongest or the smartest that will be successful—it's the ones who have laser-like focus. As Bruce Lee famously said, “The successful warrior is the average man, with laser-like focus.” Having the right mindset, discipline, and determination can take us much farther than any talent or IQ.
 
 <!-- </quote> -->
 

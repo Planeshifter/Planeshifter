@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Having money isn't the only thing that matters. As Jim Rohn said: "The greatest reward in becoming a millionaire is not the amount of money that you earn. It is the kind of person that you have to become to become a millionaire in the first place." Money isn't everything, but the journey to get there can shape who we are and help us grow.
+We can't expect to achieve excellence in one single act. As Aristotle said, "We are what we repeatedly do. Excellence, then, is not an act, but a habit". It requires us to consistently put in effort and maintain our focus on success. We must have the right attitude and dedication to become excellent.
 
 <!-- </quote> -->
 

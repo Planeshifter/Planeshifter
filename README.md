@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-We can't expect to achieve excellence in one single act. As Aristotle said, "We are what we repeatedly do. Excellence, then, is not an act, but a habit". It requires us to consistently put in effort and maintain our focus on success. We must have the right attitude and dedication to become excellent.
+No matter how big your dreams are, it’s important to focus on the present and make sure that you are doing everything you can to serve one customer at a time. As Gary Comer said, “Worry about being better; bigger will take care of itself. Think one customer at a time and take care of each one the best way you can.”
 
 <!-- </quote> -->
 

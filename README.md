@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Hard work pays off, as Robert Frost said: "By working faithfully eight hours a day you may eventually get to be boss and work twelve hours a day". It takes dedication and effort to reach the top, and it's important to remember that success doesn't come overnight.
+To create a successful business, you need to make sure your product is either better or cheaper than its alternatives. This is the only way to ensure that your business remains viable over time. As Jim Koch, founder of Boston Beer Co., said: “You have a viable business only if your product is either better or cheaper than the alternatives. If it’s not one or the other, you might make some money at first, but it’s not a sustainable business.”
 
 <!-- </quote> -->
 

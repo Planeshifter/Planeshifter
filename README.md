@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-What good is creativity, if you can't sell it? That's what David Ogilvy said. Or, as David Ogilvy said, "In the modern world of business, it is useless to be a creative, original thinker unless you can also sell what you create." This means that having an idea is great, but if you can't market it and make it profitable, then it won't be of any use to you. This quote is important to you because it encourages you to not only have creative ideas, but to also think about how to turn them into profitable businesses. Being able to recognize a great idea and then effectively market it so it can be successful is a skill that will be valuable to you in both your personal and professional life.
+Achieving success isn't easy, but it is achievable. As the Chinese proverb says, "A journey of a thousand miles begins with a single step." It's important to stay focused on the end goal and taking one step at a time. We can't expect immediate results, but with hard work and dedication, we can get closer to achieving our dreams.
 
 <!-- </quote> -->
 

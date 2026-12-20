@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Achieving success isn't easy, but it is achievable. As the Chinese proverb says, "A journey of a thousand miles begins with a single step." It's important to stay focused on the end goal and taking one step at a time. We can't expect immediate results, but with hard work and dedication, we can get closer to achieving our dreams.
+How can a broken bird fly? It can't. Or, as Langston Hughes said, "Hold fast to dreams, for if dreams die, life is a broken winged bird that cannot fly." This quote emphasizes the importance of not giving up on our dreams in order to live a fulfilling life. Without dreams and ambition, our lives will be limited and stagnant. This quote is important because it reminds us to keep our hopes and ambitions alive and strive for the life we want.
 
 <!-- </quote> -->
 

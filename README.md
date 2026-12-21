@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-How can a broken bird fly? It can't. Or, as Langston Hughes said, "Hold fast to dreams, for if dreams die, life is a broken winged bird that cannot fly." This quote emphasizes the importance of not giving up on our dreams in order to live a fulfilling life. Without dreams and ambition, our lives will be limited and stagnant. This quote is important because it reminds us to keep our hopes and ambitions alive and strive for the life we want.
+You can't just be a businessman, you have to be a business. This is what Jay-Z means when he said "I'm not a businessman. I'm a business, man.". To succeed, you have to think outside the box, challenge the status quo, and create something that will last beyond your lifetime. It's not enough to be a businessman; you have to have the vision and the drive of a business.
 
 <!-- </quote> -->
 

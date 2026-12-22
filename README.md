@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-You can't just be a businessman, you have to be a business. This is what Jay-Z means when he said "I'm not a businessman. I'm a business, man.". To succeed, you have to think outside the box, challenge the status quo, and create something that will last beyond your lifetime. It's not enough to be a businessman; you have to have the vision and the drive of a business.
+What is the cure for all of life's ills? Wisdom. Or, as Thomas Huxley said, "The only medicine for suffering, crime, and all the other woes of mankind, is wisdom." Wisdom can help us to better understand our experiences and make smart decisions. In our daily life, wisdom can guide us to make better choices that will benefit us and the people around us.
 
 <!-- </quote> -->
 

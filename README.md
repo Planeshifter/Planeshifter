@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-We all have a finite amount of time to create the life we want. As Steve Jobs said: "Your time is limited, so don’t waste it living someone else’s life. Don’t be trapped by dogma ― which is living with the results of other people’s thinking. Don’t let the noise of other’s opinions drown out your own inner voice. And most important, have the courage to follow your heart and intuition. They somehow already know what you truly want to become. Everything else is secondary.” Make sure you take the time to listen to your intuition, and then take the steps necessary to make it come alive.
+What fuels achievement? Goals. Or, as Brian Tracy said, "Goals are the fuel in the furnace of achievement." This quote encourages us to set goals to motivate and inspire us to reach our highest potential and achieve our ambitions. This relates to my daily life because it reminds me to set goals that will push me to continue striving towards creating the life that I want and achieving my dreams.
 
 <!-- </quote> -->
 

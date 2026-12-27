@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Why can't you please everyone? You can't please everyone. Or, as Herbert Bayard Swope said, "I cannot give you the formula for success, but I can give you the formula for failure - which is: Try to please everybody." This quote recognizes that it is generally not possible to please everyone and that trying to do so can be a recipe for failure. It reminds us to stay focused on our own goals and not worry too much about what others think. In our daily lives, this quote reminds us to stay true to ourselves and our values, rather than trying to live up to everyone else's expectations.
+Mark Zuckerberg is a modern example of how important it is to learn how to program. He advises us to learn and develop our skills in this field, as it can bring great success and opportunities. As he says: "My number one piece of advice is: you should learn how to program". With the right knowledge and techniques, we can unlock new possibilities.
 
 <!-- </quote> -->
 

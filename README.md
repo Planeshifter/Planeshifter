@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Death is a part of life and an inevitable reality that each of us will have to face. As Steve Jobs said, “Remembering you are going to die is the best way I know to avoid the trap of thinking you have something to lose." We should remember that life is short, and make the most of it by living it to the fullest.
+Success isn't just about financial wealth. As Tony Robbins said, "Success is doing what you want, where you want, when you want, with whom you want as much as you want". To truly be successful, you must follow your passion and be surrounded by people who support and motivate you.
 
 <!-- </quote> -->
 

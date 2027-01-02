@@ -11,7 +11,7 @@
 
 <!-- <quote> -->
 
-Life is full of risks and taking risks means making mistakes. As Jeff Clavier said: "If we don’t allow ourselves to make mistakes, we will never invest in things that are radical." We must embrace the fear of failure in order to achieve success. Taking risks can be scary but can also be rewarding.
+What can be created without knowledge? Imagination. Or, as Albert Einstein said, "Imagination is more important than knowledge." This quote means that having ideas and thinking outside the box is more important than simply possessing existing knowledge. In life, having creative and innovative thoughts and ideas can help us to be successful and get ahead, whether in the workplace, in relationships, or in any other area. We can use our imaginations to come up with new solutions and approaches that can benefit us in the long run.
 
 <!-- </quote> -->
 
